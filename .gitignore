@@ -1,0 +1,35 @@
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Logs ---
+logs/
+
+# --- Large / private media -------------------------------------------------
+# Never commit raw footage (your own video) or rendered outputs.
+# The single curated showcase clip lives in demo/ and IS tracked.
+videos/
+
+# --- Pose model weights (re-downloaded by `python setup_model.py`) ---
+models/*.task
+
+# --- Generated data: landmark caches, per-session CSVs, charts -------------
+# These are derived from your private footage and are regenerable. Keep only
+# the pro-reference numbers (no video, safe to share).
+data/*
+!data/reference_alcaraz.json
+
+# --- IDE ---
+.idea/
+.vscode/
+
+# --- OS cruft ---
+.DS_Store
+Thumbs.db
